@@ -26,7 +26,7 @@ Installed GitHub desktop and signing in with the created account.
 
 Cloning an existing project.
 
-![](https://github.com/prakhya536/Web-Programming/blob/main/Documentation/clone%20repo.png) \
+![](https://github.com/prakhya536/Web-Programming/blob/main/Documentation/clone%20repo.png) 
 
 Successfully cloned an existing repository.
 
@@ -38,7 +38,7 @@ Add file to project.
 
 File added in GitHub desktop and commit file to project.
 
-https://github.com/prakhya536/Web-Programming/blob/main/Documentation/file%20added%20to%20gh%20desk%20and%20commit.png
+![](https://github.com/prakhya536/Web-Programming/blob/main/Documentation/file%20added%20to%20gh%20desk%20and%20commit.png)
 
 Push file to the cloud.
 
@@ -46,8 +46,7 @@ Push file to the cloud.
 
 Checking file on cloud.
 
-![](https://github.com/prakhya536/Web-Programming/blob/main/Documentation/push%20to%20origin.png).
-
+![](https://github.com/prakhya536/Web-Programming/blob/main/Documentation/check%20file%20n%20cloud.png)
 Creating an account using UMKC id in Web Strom IDE.
 
 ![](https://github.com/prakhya536/Web-Programming/blob/main/Documentation/sign%20up%20ws.png)
