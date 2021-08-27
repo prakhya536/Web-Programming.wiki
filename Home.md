@@ -20,7 +20,7 @@ Install GitHub desktop.
 
 Installed GitHub desktop and signing in with the created account.
 
-![](https://github.com/prakhya536/Web-Programming/blob/main/Documentation/down%20gh%20desk.png)
+![](https://github.com/prakhya536/Web-Programming/blob/main/Documentation/gh%20desk%20install.PNG)
 
 ![](https://github.com/prakhya536/Web-Programming/blob/main/Documentation/gh%20desk.PNG)
 
@@ -47,7 +47,8 @@ Push file to the cloud.
 Checking file on cloud.
 
 ![](https://github.com/prakhya536/Web-Programming/blob/main/Documentation/check%20file%20n%20cloud.png)
-Creating an account using UMKC id in Web Strom IDE.
+
+Creating an account using UMKC id in Web Storm IDE.
 
 ![](https://github.com/prakhya536/Web-Programming/blob/main/Documentation/sign%20up%20ws.png)
 
@@ -55,9 +56,36 @@ Creating an account using UMKC id in Web Strom IDE.
 
 ![](https://github.com/prakhya536/Web-Programming/blob/main/Documentation/license%20ws.png)
 
-Installing Web Strom IDE desktop.
+Installing Web Storm IDE desktop.
 
 ![](https://github.com/prakhya536/Web-Programming/blob/main/Documentation/desk%20ws%20down.png)
 
+Successfully installed and logged in Web Storm IDE.
+
+![](https://github.com/prakhya536/Web-Programming/blob/main/Documentation/ws.jpeg)
+
+Creating a new project in web storm.
+
+![](https://github.com/prakhya536/Web-Programming/blob/main/Documentation/down%20wss.png)
+
+Created a new project.
+
+![](https://github.com/prakhya536/Web-Programming/blob/main/Documentation/create%20proj%20ws.png)
+
+Create a new .html file to the project.
+
+![](https://github.com/prakhya536/Web-Programming/blob/main/Documentation/add%20html.png)
+
+![](https://github.com/prakhya536/Web-Programming/blob/main/Documentation/add%20htmll.png)
+
+Run the current .html file and see the result.
+
+![](https://github.com/prakhya536/Web-Programming/blob/main/Documentation/run%20html.png)
+
+
+
+
+
+ 
 
 
