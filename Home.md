@@ -48,6 +48,18 @@ Checking file on cloud.
 
 ![](https://github.com/prakhya536/Web-Programming/blob/main/Documentation/check%20file%20n%20cloud.png)
 
+Created a new issue.
+
+![](https://github.com/prakhya536/Web-Programming/blob/main/Documentation/Screenshot%20(6).png)
+
+Used the fork option and forked the angular page from the provided link.
+
+![](https://github.com/prakhya536/Web-Programming/blob/main/Documentation/Screenshot%20(7).png)
+
+Created a branch called first branch and pulled the request.
+
+![](https://github.com/prakhya536/Web-Programming/blob/main/Documentation/Screenshot%20(8).png)
+
 Creating an account using UMKC id in Web Storm IDE.
 
 ![](https://github.com/prakhya536/Web-Programming/blob/main/Documentation/sign%20up%20ws.png)
