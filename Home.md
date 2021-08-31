@@ -56,7 +56,7 @@ Used the fork option and forked the angular page from the provided link.
 
 ![](https://github.com/prakhya536/Web-Programming/blob/main/Documentation/Screenshot%20(7).png)
 
-Created a branch called first branch and pulled the request.
+Created a branch called first branch, modified the demo.txt file and pulled the branch request.
 
 ![](https://github.com/prakhya536/Web-Programming/blob/main/Documentation/Screenshot%20(8).png)
 
