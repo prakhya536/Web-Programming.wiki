@@ -1,25 +1,43 @@
 # HTML Task
-1.Create an HTML document named "index.html".
-2.The page should contain
+1.Created an HTML document named "index.html".
+2.This page contains
 •paragraphs
 •Headings
 •unordered list
 •ordered list
 •at least two div & span elements
 •at least four block and inline elements
-•images at appropriate locations in the HTML file and should be clickable, i.e., when you click the image, it should redirect you to the location of the image in a new tab
+•images at appropriate locations in the HTML file and should be clickable, i.e., when you click the image, it will redirect you to the location of the image in a new tab
 •any relevant video/YouTube video. The video should have controls like play, pause, etc.
 
-# Output 
+* code snippet
+![](https://github.com/prakhya536/Web-Programming/blob/main/ICP2/task%201/documentation/code1.PNG)
+![](https://github.com/prakhya536/Web-Programming/blob/main/ICP2/task%201/documentation/code%202.PNG)
+![](https://github.com/prakhya536/Web-Programming/blob/main/ICP2/task%201/documentation/code%203.PNG)
 
-![](https://github.com/prakhya536/Web-Programming/blob/main/ICP2/snip1.PNG)
+* Task 1 - output
 
-![](https://github.com/prakhya536/Web-Programming/blob/main/ICP2/snip2.PNG)
+![](https://github.com/prakhya536/Web-Programming/blob/main/ICP2/task%201/documentation/output1%20(1).png)
+![](https://github.com/prakhya536/Web-Programming/blob/main/ICP2/task%201/documentation/output1%20(2).png)
 
-![](https://github.com/prakhya536/Web-Programming/blob/main/ICP2/snip3.PNG)
+* Clickable image output
+![](https://github.com/prakhya536/Web-Programming/blob/main/ICP2/task%201/documentation/clickable%20image.png)
 
-![](https://github.com/prakhya536/Web-Programming/blob/main/ICP2/snip4.PNG)
+* **Task2 - Google home page**
+Downloaded the Source Code and run the starter code given in the Inclass folder with WebStorm2, added the notifications icon and your image in the corner of the page and the recently opened tabs below the search bars of Google.
 
-![](https://github.com/prakhya536/Web-Programming/blob/main/ICP2/snip5.PNG)
+* Task 2 - Google home page.
+![](https://github.com/prakhya536/Web-Programming/blob/main/ICP2/task%202/documentation/Capture.PNG)
+![](https://github.com/prakhya536/Web-Programming/blob/main/ICP2/task%202/documentation/code%202.PNG)
+![](https://github.com/prakhya536/Web-Programming/blob/main/ICP2/task%202/documentation/code%203.PNG)
 
-![](https://github.com/prakhya536/Web-Programming/blob/main/ICP2/snip6.PNG)
+* CSS code snippet.
+![](https://github.com/prakhya536/Web-Programming/blob/main/ICP2/task%202/documentation/css%20%20(1).png)
+![](https://github.com/prakhya536/Web-Programming/blob/main/ICP2/task%202/documentation/css%20%20(2).png)
+![](https://github.com/prakhya536/Web-Programming/blob/main/ICP2/task%202/documentation/css%20%20(3).png)
+![](https://github.com/prakhya536/Web-Programming/blob/main/ICP2/task%202/documentation/css%20%20(4).png)
+
+* Task 2 - output
+![](https://github.com/prakhya536/Web-Programming/blob/main/ICP2/task%202/documentation/output.png)
+
+
