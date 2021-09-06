@@ -40,4 +40,17 @@ Downloaded the Source Code and run the starter code given in the Inclass folder 
 * Task 2 - output
 ![](https://github.com/prakhya536/Web-Programming/blob/main/ICP2/task%202/documentation/output.png)
 
+* Task 3 - Grid Task
+As shown in the Image II, create a 'cube-shaped color grid' using HTML <div>, <span> elements and CSS elements •Each color grid should be 70 × 70 •The cube should be center-aligned •No mandatory of colors (you can choose colors you like).
+
+* Code snippet
+![](https://github.com/prakhya536/Web-Programming/blob/main/ICP2/task%203/documentation/code%201.PNG)
+
+* CSS snippet
+![](https://github.com/prakhya536/Web-Programming/blob/main/ICP2/task%203/documentation/css%20code.PNG)
+
+* Task 3 - output
+![](https://github.com/prakhya536/Web-Programming/blob/main/ICP2/task%203/documentation/output.png)
+
+
 
