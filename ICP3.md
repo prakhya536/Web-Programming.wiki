@@ -69,7 +69,9 @@ After clicking on any of the image it is redirecting to the given github link wh
 
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP3-prakhya536/blob/main/RWD%20Task/Documentation/Screenshot%20(77).png)
 
-The below output shows the responsiveness of the page as I changed to mobile view
+The below output shows the responsiveness of the page as I changed to mobile view.
+
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP3-prakhya536/blob/main/RWD%20Task/Documentation/mobile.PNG)
 
 
 
