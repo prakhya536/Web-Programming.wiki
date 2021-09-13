@@ -10,8 +10,7 @@ To build game - Rock Paper Scissors using JavaScript
 
 Create a page which looks like the below mockup(RWD Task)
 
-![](https://github.com/UMKC-APL-WebMobileProgramming/ICP3-prakhya536/blob/main/RWD%20Task/Documentation/RWD%20Mock.PNG)
-
+![](https://github.com/prakhya536/Web-Programming/blob/main/ICP3/RWD%20Task/Documentation/RWD%20Mock.PNG)
 **Approach**
 
 Task 1: 
