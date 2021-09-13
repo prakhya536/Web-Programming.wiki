@@ -17,7 +17,7 @@ Task 1:
 
 Step 1: Create Rock, Paper, Scissors buttons and assign Id.
 
-![](https://github.com/UMKC-APL-WebMobileProgramming/ICP3-prakhya536/blob/main/RWD%20Task/Documentation/Code1.PNG)
+![](https://github.com/prakhya536/Web-Programming/blob/main/ICP3/RWD%20Task/Documentation/Code1.PNG)
 
 Step 2: Call the function when button is clicked as shown below
 
