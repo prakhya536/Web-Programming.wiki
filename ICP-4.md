@@ -43,6 +43,8 @@ Output for task 2 :
  
 ![](https://github.com/prakhya536/Web-Programming/blob/main/ICP4/Githubuserfinder/Documentation/Output1.PNG)
 
+Here I have tried giving dome random user as it is not there it shows user not found 
+
 ![](https://github.com/prakhya536/Web-Programming/blob/main/ICP4/Githubuserfinder/Documentation/Output2.PNG)
 
 ![](https://github.com/prakhya536/Web-Programming/blob/main/ICP4/Githubuserfinder/Documentation/Output3.PNG)
