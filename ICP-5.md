@@ -38,6 +38,6 @@ Countdown timer starts running by default
 
 ![](https://github.com/prakhya536/Web-Programming/blob/main/ICP5/documetation/Count%20down%20timer%20Output.png)
 
-We can also custom select date using date picker
+We can also custom select date
 
 ![](https://github.com/prakhya536/Web-Programming/blob/main/ICP5/documetation/Custom%20select%20date%20Output.png)
