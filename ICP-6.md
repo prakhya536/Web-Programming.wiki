@@ -32,8 +32,6 @@ Use the App id and Application Keys for the API request that you make.
 
 ![](https://github.com/prakhya536/Web-Programming/blob/main/ICP6/documentation/Screenshot%20(100).png)
 
-![](https://github.com/prakhya536/Web-Programming/blob/main/ICP6/documentation/Screenshot%20(101).png)
-
 TASK: Create a Recipe and restaurant Search application
 
 I have implemented routing in this task and created 3 menu options and the page gets routed based on the selection.
