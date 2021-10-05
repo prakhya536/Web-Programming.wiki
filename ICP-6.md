@@ -46,5 +46,58 @@ The user can use the text-boxes to search the recipe and restaurant, these input
 
 The user can also subscribe to the newsletter from the home page.
 
-Code:
+**Code:**
+
+![](https://github.com/prakhya536/Web-Programming/blob/main/ICP6/documentation/Screenshot%20(101).png)
+
+![](https://github.com/prakhya536/Web-Programming/blob/main/ICP6/documentation/Screenshot%20(102).png)
+
+**Output for Home page :** 
+
+![](https://github.com/prakhya536/Web-Programming/blob/main/ICP6/documentation/Screenshot%20(103).png)
+
+**Routing Module:**
+
+**Code:**
+
+Using the Routing Module and router link the navigation is done between different pages.
+
+![](https://github.com/prakhya536/Web-Programming/blob/main/ICP6/documentation/Screenshot%20(104).png)
+
+**Recipe Search page:**
+
+HTML elements are looped over the list of data that is received as a response from the endpoint.
+
+![](https://github.com/prakhya536/Web-Programming/blob/main/ICP6/documentation/Screenshot%20(105).png)
+
+![](https://github.com/prakhya536/Web-Programming/blob/main/ICP6/documentation/Screenshot%20(106).png)
+
+![](https://github.com/prakhya536/Web-Programming/blob/main/ICP6/documentation/Screenshot%20(108).png)
+
+Using the HttpClient service, I made a call using the client is and the secret to the endpoint, and the response is stored in a variable. This variable is bonded to HTML elements using ngFor, I have generated the list of recipes and places.
+
+![](https://github.com/prakhya536/Web-Programming/blob/main/ICP6/documentation/Screenshot%20(107).png)
+
+**OUTPUT:**
+
+![](https://github.com/prakhya536/Web-Programming/blob/main/ICP6/documentation/Screenshot%20(112).png)
+
+The user can navigate directly to the maps on click to view the distance.
+
+![](https://github.com/prakhya536/Web-Programming/blob/main/ICP6/documentation/Screenshot%20(110).png)
+
+The user can navigate by clicking on the link to view the recipe.
+
+![](https://github.com/prakhya536/Web-Programming/blob/main/ICP6/documentation/Screenshot%20(113).png)
+
+**Contact:**
+
+![](https://github.com/prakhya536/Web-Programming/blob/main/ICP6/documentation/Screenshot%20(115).png)
+
+![](https://github.com/prakhya536/Web-Programming/blob/main/ICP6/documentation/Screenshot%20(116).png)
+
+
+
+
+
 
