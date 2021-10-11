@@ -29,8 +29,7 @@ email: pkfm7@umsystem.edu
 ***
 
 *GitHub Repository*
-https://github.com/pravallika0697/Web-Programming/tree/main/Web/Web_ICP7/Source
-
+https://github.com/prakhya536/Web-Programming/tree/main/Web_ICP7/Source/LibraryManagementSystem
 ***
 
 **Output**
