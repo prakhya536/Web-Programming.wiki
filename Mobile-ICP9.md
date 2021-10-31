@@ -70,11 +70,20 @@ The sendEmail function is called when you click the submit button on the main ac
 
 ### Output
 
+* MainActivity pages has different toppings, quantity, username, email and submit order buttuons.
+
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Mobile/Mobile_ICP9/Documentation/Screenshot_1635705484.png)
+
+* We can select the topings and quantity accordingly
 
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Mobile/Mobile_ICP9/Documentation/Screenshot_1635705523.png)
 
+* When I click on summary button it redirects to OrderSummaryActivity and displays the order details.
+
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Mobile/Mobile_ICP9/Documentation/Screenshot_1635707007.png)
+
+
+* When clicked on order button it redirects to the email page to send the order details through email.
 
 
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Mobile/Mobile_ICP9/Documentation/Screenshot_1635705530.png)
