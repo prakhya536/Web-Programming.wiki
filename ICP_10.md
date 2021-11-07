@@ -97,7 +97,7 @@ Earthquake Info App: Create a mobile application with the following requirements
 
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Mobile/Mobile_ICP10/Documentation/Screenshot_1636314617.png)
 
-**The source code GitHub Repository: https://github.com/UMKC-APL-WebMobileProgramming/ICP10-pravallika0697/tree/main/Source/EarthquakeApp**
+**The source code GitHub Repository: https://github.com/UMKC-APL-WebMobileProgramming/ICP10-prakhya536/tree/main/src**
 
 ### THANK YOU 
 **Prakhya S.**
