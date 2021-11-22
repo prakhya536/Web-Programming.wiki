@@ -1,43 +1,52 @@
-**ICP - 5 Wiki**
+### ICP - 5 
+### Group - 39 
+## My partner name: Pravallika Sai Krothapalli
 
-**Task - 1 : To-Do Application**
+**Task - 1: To-Do Application**
 
-Implement a to-do web application using Angular
+**Objective: Develop a basic to-do list application using Angular (not AngularJS)elements,which are discussed and used in Use Case**
 
-**Task - 2 : Countdown timer**
+**Task - 2: Countdown timer**
 
-Develop a basic countdown timer application using Angular elements discussed and used in Use Case.
+* Implement a count-down timer that displays months, days, hours, minutes, and seconds to a user-entered event.
+* Create separate components, template, and CSS files for Task 2 (keep it clean)
+* Combine both tasks into single applications
 
 **Task - 1:**
+Write functions to add, delete and complete tasks in the to-do application
 
-Write functions to add, delete and complete tasks in to-do application
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/Web_ICP5/documentation/Screenshot%20(255).png)
 
-![](https://github.com/prakhya536/Web-Programming/blob/main/ICP5/documetation/code1.png)
+**Output**
 
-**Final Output**
+Application look and feel: 
 
-The application looks lie the below screenshot :
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/Web_ICP5/documentation/Screenshot%20(256).png)
 
-![](https://github.com/prakhya536/Web-Programming/blob/main/ICP5/documetation/Output1.png)
+* Adding/ Submitting new item to To-Do List
 
-Completing a task (Represented by strike through text)
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/Web_ICP5/documentation/Capture.PNG)
 
-![](https://github.com/prakhya536/Web-Programming/blob/main/ICP5/documetation/Strike%20Output.png)
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/Web_ICP5/documentation/Capture1.PNG)
 
-Deleting a task (Tasks removed)
+* Checking items for completion (Text and icon turns green)
 
-![](https://github.com/prakhya536/Web-Programming/blob/main/ICP5/documetation/delete%20task%20Output.png)
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/Web_ICP5/documentation/Capture2.PNG)
 
-Adding new tasks (Tasks get appended at the end of the list)
+* Deleted Task 1
 
-![](https://github.com/prakhya536/Web-Programming/blob/main/ICP5/documetation/Added%20new%20task%20Output.png)
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/Web_ICP5/documentation/Capture3.PNG)
 
-Task -2:
 
-Countdown timer starts running by default
+### Task - 2
+### Countdown Timer with User's event input
 
-![](https://github.com/prakhya536/Web-Programming/blob/main/ICP5/documetation/Count%20down%20timer%20Output.png)
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/Web_ICP5/documentation/Capture4.PNG)
 
-We can also custom select date
+### Date picker for user's event
+* User can select date and time
+* Count down timer will display time according to date/time entered
 
-![](https://github.com/prakhya536/Web-Programming/blob/main/ICP5/documetation/Custom%20select%20date%20Output.png)
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/Web_ICP5/documentation/Screenshot%20(259).png)
+
+
